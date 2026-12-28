@@ -1,16 +1,19 @@
-## Hi there 👋
+::: {align="center"}
+`<img src="./image.webp" alt="Apresentação - Gabriel Duarte" width="320" />`{=html}
 
-<!--
-**Gabrielduarte77-11/Gabrielduarte77-11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi 👋, I'm Gabriel Duarte
+:::Sobre mim
+- 🎓 Técnico em Automação Industrial
+- 💻 Tenho interesse em programação e tecnologia
+- ⚙️ Gosto de desenvolver projetos com microcontroladores e CLPs
+- 🚀 Sempre buscando aprender, evoluir e colocar novas ideias em
+  prática
+Tecnologias e conhecimentos
+- Automação Industrial
+- CLP e sistemas de controle
+- Programação de microcontroladores
+- HTML, CSS e JavaScript
+- TIA Portal e Factory I/O
+::: {align="center"}
+**Obrigado pela visita! 😄**
+:::
